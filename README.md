@@ -112,8 +112,6 @@ Screenshots of the actual game environment, room exploration, diary investigatio
 
 **Project Name:** Haunted Mansion: The Secret of the Haunted Mansion
 
-**Project Type:** 2D Mystery Horror Detective Game
-
 **Programming Language:** C
 
 **Graphics Library:** Raylib
@@ -124,4 +122,9 @@ Screenshots of the actual game environment, room exploration, diary investigatio
 
 ---
 
-**Note:** This project was developed as an academic CSE lab project to demonstrate programming concepts, interactive game development, and the practical application of algorithms.
+## Gameplay Demonstration
+
+Watch the gameplay demonstration of Haunted Mansion:
+
+[**Watch on YouTube**](https://youtu.be/QJcWx3L_3X8)
+
